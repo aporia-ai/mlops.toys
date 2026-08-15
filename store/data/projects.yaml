@@ -1,3 +1,25 @@
+- name: Anycloud
+  worksWellWith:
+    - [Cloud]
+    - [Python]
+    - [Github Actions]
+  buttonText: Try Anycloud
+  link: 'https://anycloud.sh/'
+  category: Training Orchestration
+  description: >-
+    Anycloud is a CLI and Python SDK for running containerized AI jobs,
+    services, and VMs across connected AWS, Azure, GCP, Lambda, Vast, and
+    other cloud accounts.
+
+
+    - **Multi-cloud execution:** Run the same Docker workload across providers
+    without rewriting it for each cloud.
+
+    - **GPU discovery:** Compare available GPU types and prices before choosing
+    where a workload runs.
+
+    - **Infrastructure in your accounts:** Keep workloads and data inside your
+    connected cloud accounts without operating Kubernetes.
 - name: Datature
   worksWellWith:
       - [Amazon S3]
